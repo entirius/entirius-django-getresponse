@@ -36,7 +36,7 @@ Same rule applies to PR descriptions: no `Generated with [Claude Code]` footer.
 
 ```
 src/django_getresponse/
-├── apps.py                         # DjangoPricemanagerConfig (sic) — wires signal receivers in ready()
+├── apps.py                         # DjangoPricemanagerConfig (sic, is_volkanos=True) — wires signal receivers in ready()
 ├── settings.py                     # MEDIA_URL passthrough + consent/url-key settings
 ├── bi.py                           # BI event class
 ├── admin/                          # Django admin + inline mixins
