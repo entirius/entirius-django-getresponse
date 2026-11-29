@@ -1,6 +1,6 @@
 [project]
 name = "entirius-django-getresponse"
-version = "3.0.0"
+version = "3.0.1"
 description = "GetResponse marketing integration for Entirius: accounts, campaigns, contact, category and product sync"
 keywords = ["django", "getresponse", "email-marketing", "integration", "ecommerce", "entirius"]
 classifiers = [
