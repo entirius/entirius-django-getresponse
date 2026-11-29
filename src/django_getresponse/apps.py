@@ -9,6 +9,7 @@ class DjangoPricemanagerConfig(AppConfig):
     default_auto_field = "django.db.models.BigAutoField"
     name = "django_getresponse"
     verbose_name = "Django GetResponse"
+    is_volkanos = True
 
     def ready(self):
         """Register signal handlers when app is ready."""
